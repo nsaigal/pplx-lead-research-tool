@@ -1,0 +1,6 @@
+.env
+leads
+cio_leads.csv
+__pycache__
+prompts.yaml
+.DS_Store
